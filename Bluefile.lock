@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "bluefile_b3": "b3:9dc6dad91d651ffc18d127264deb65377b2c32c6e2d5776c4bdda23185741895",
+  "bluefile_b3": "b3:c4edea0ff16f0a80f6811163241ead2c968a334fc2030adc794f6dcd30f78ecd",
   "manifest": {
     "schema": 1,
     "name": "bidama-hikisuu",
@@ -19,7 +19,8 @@
         "inputs": [
           "bidamas",
           "heni"
-        ]
+        ],
+        "stage": "ci"
       }
     },
     "apps": {},
